@@ -20,7 +20,10 @@
 | YXHelper 管理后台 | [yxhelper-admin/AGENTS.md](https://github.com/yao-Hub/yxhelper-admin/blob/main/AGENTS.md) |
 | YXHelper 官网 | [yxhelper-portal/AGENTS.md](https://github.com/yao-Hub/yxhelper-portal/blob/main/AGENTS.md) |
 | 方块助手 | [block-blast-assistant/AGENT.md](https://github.com/yao-Hub/block-blast-assistant/blob/main/AGENT.md) |
-| 西瓜啃书 | [xiaoxiaoshuo-skills/AGENTS.md](https://github.com/yao-Hub/xiaoxiaoshuo-skills/blob/main/AGENTS.md) |
+| 西瓜啃书插件 | [xiaoxiaoshuo-extension/AGENTS.md](https://github.com/yao-Hub/xiaoxiaoshuo-extension/blob/main/AGENTS.md) |
+| 西瓜啃书小程序 | [xiaoxiaoshuo-miniapp/AGENTS.md](https://github.com/yao-Hub/xiaoxiaoshuo-miniapp/blob/main/AGENTS.md) |
+| 西瓜啃书管理后台 | [xiaoxiaoshuo-admin/AGENTS.md](https://github.com/yao-Hub/xiaoxiaoshuo-admin/blob/main/AGENTS.md) |
+| 西瓜啃书后端 | [xiaoxiaoshuo-server/AGENTS.md](https://github.com/yao-Hub/xiaoxiaoshuo-server/blob/main/AGENTS.md) |
 
 ## 维护原则
 
