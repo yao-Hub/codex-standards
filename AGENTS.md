@@ -26,4 +26,5 @@
 - 编码与重构：[CODING_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/CODING_PRINCIPLES.md)
 - 前端开发：[FRONTEND_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/FRONTEND_PRINCIPLES.md)
 - 后端开发：[BACKEND_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/BACKEND_PRINCIPLES.md)
+- 测试维护：[TESTING_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/TESTING_PRINCIPLES.md)
 - 提交与发布：[DELIVERY_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/DELIVERY_PRINCIPLES.md)

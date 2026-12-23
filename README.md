@@ -10,6 +10,7 @@
 | [CODING_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/CODING_PRINCIPLES.md) | 模块化、解耦、可维护性与安全 |
 | [FRONTEND_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/FRONTEND_PRINCIPLES.md) | TypeScript、Vue、管理后台和静态站点 |
 | [BACKEND_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/BACKEND_PRINCIPLES.md) | 路由、服务、仓储、数据库、事务与测试 |
+| [TESTING_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/TESTING_PRINCIPLES.md) | 测试保留、删除与编写标准 |
 | [DELIVERY_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/DELIVERY_PRINCIPLES.md) | Git、验证、发布和中文说明 |
 
 ## 项目规范位置
