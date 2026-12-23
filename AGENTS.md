@@ -23,7 +23,7 @@
 
 按任务类型继续读取：
 
-- 编码与重构：`docs/CODING_PRINCIPLES.md`
-- 前端开发：`docs/FRONTEND_PRINCIPLES.md`
-- 后端开发：`docs/BACKEND_PRINCIPLES.md`
-- 提交与发布：`docs/DELIVERY_PRINCIPLES.md`
+- 编码与重构：[CODING_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/CODING_PRINCIPLES.md)
+- 前端开发：[FRONTEND_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/FRONTEND_PRINCIPLES.md)
+- 后端开发：[BACKEND_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/BACKEND_PRINCIPLES.md)
+- 提交与发布：[DELIVERY_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/DELIVERY_PRINCIPLES.md)

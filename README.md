@@ -6,21 +6,21 @@
 
 | 文档 | 适用范围 |
 | --- | --- |
-| `AGENTS.md` | 通用规则入口和优先级 |
-| `docs/CODING_PRINCIPLES.md` | 模块化、解耦、可维护性与安全 |
-| `docs/FRONTEND_PRINCIPLES.md` | TypeScript、Vue、管理后台和静态站点 |
-| `docs/BACKEND_PRINCIPLES.md` | 路由、服务、仓储、数据库、事务与测试 |
-| `docs/DELIVERY_PRINCIPLES.md` | Git、验证、发布和中文说明 |
+| [AGENTS.md](https://github.com/yao-Hub/codex-standards/blob/main/AGENTS.md) | 通用规则入口和优先级 |
+| [CODING_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/CODING_PRINCIPLES.md) | 模块化、解耦、可维护性与安全 |
+| [FRONTEND_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/FRONTEND_PRINCIPLES.md) | TypeScript、Vue、管理后台和静态站点 |
+| [BACKEND_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/BACKEND_PRINCIPLES.md) | 路由、服务、仓储、数据库、事务与测试 |
+| [DELIVERY_PRINCIPLES.md](https://github.com/yao-Hub/codex-standards/blob/main/docs/DELIVERY_PRINCIPLES.md) | Git、验证、发布和中文说明 |
 
 ## 项目规范位置
 
 | 项目 | 项目专属规范 |
 | --- | --- |
-| YXHelper 后端 | `../yxhelper-server/AGENTS.md` |
-| YXHelper 管理后台 | `../yxhelper-admin/AGENTS.md` |
-| YXHelper 官网 | `../yxhelper-portal/AGENTS.md` |
-| 方块助手 | `../block-blast-assistant/AGENT.md` |
-| 西瓜啃书 | `../xiaoxiaoshuo-skills/AGENTS.md` |
+| YXHelper 后端 | [yxhelper-server/AGENTS.md](https://github.com/yao-Hub/yxhelper-server/blob/main/AGENTS.md) |
+| YXHelper 管理后台 | [yxhelper-admin/AGENTS.md](https://github.com/yao-Hub/yxhelper-admin/blob/main/AGENTS.md) |
+| YXHelper 官网 | [yxhelper-portal/AGENTS.md](https://github.com/yao-Hub/yxhelper-portal/blob/main/AGENTS.md) |
+| 方块助手 | [block-blast-assistant/AGENT.md](https://github.com/yao-Hub/block-blast-assistant/blob/main/AGENT.md) |
+| 西瓜啃书 | [xiaoxiaoshuo-skills/AGENTS.md](https://github.com/yao-Hub/xiaoxiaoshuo-skills/blob/main/AGENTS.md) |
 
 ## 维护原则
 
